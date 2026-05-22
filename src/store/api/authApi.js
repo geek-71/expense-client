@@ -17,7 +17,7 @@ export const authApi = baseApi.injectEndpoints({
         body,
       }),
       // After login succeeds, invalidate the Session tag so getMe re-fetches
-      invalidatesTags: ['Session'],
+      // invalidatesTags: ['Session'],
     }),
 
     // POST /api/auth/logout
